@@ -5,7 +5,7 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.get("/", (req, res) => {
-    res.send("Hello! Welcome to my DevOps CI/CD Internship Project.");
+    res.send("CI/CD Pipeline Successfully Updated!");
 });
 
 app.get("/health", (req, res) => {
